@@ -1,0 +1,6 @@
+{
+  "identifier": "default",
+  "description": "Izin dasar NPB Rush",
+  "windows": ["main"],
+  "permissions": ["core:default"]
+}
